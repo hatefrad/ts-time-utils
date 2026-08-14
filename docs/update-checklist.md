@@ -82,7 +82,7 @@ const result = utilFunction(input);
 
 ```
 
-## Current Module Status (v4.2.0):
+## Current Module Status (v4.4.1):
 
 All 32 public modules complete:
 - format, calculate, validate, constants, age, calendar, parse, performance
